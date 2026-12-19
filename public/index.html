@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyHub provides organized access to free learning resources.">
+  <title>StudyHub | Learn Without Limits</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">S</span> StudyHub</a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="button button-light" id="loginOpen">Login</button>
+      <button class="button button-primary" id="registerOpen">Sign up</button>
+      <button class="button button-light hidden" id="logoutButton">Logout</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">SDG 4 · QUALITY EDUCATION</span>
+        <h1>Learn something new. <span>Every day.</span></h1>
+        <p>One simple place to discover free learning resources, build skills and move closer to your goals.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#resources">Explore resources</a>
+          <button class="button button-outline button-large" id="heroRegister">Create free account</button>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Free learning resources for curious minds</div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of books and learning" role="img">
+        <div class="art-circle"></div>
+        <div class="book book-one">Learn</div>
+        <div class="book book-two">Grow</div>
+        <div class="book book-three">Create</div>
+        <div class="art-star star-one">✦</div><div class="art-star star-two">✧</div>
+        <div class="art-caption">Your next chapter<br>starts here.</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Platform highlights">
+      <div><strong>01</strong><span>Easy to use</span></div>
+      <div><strong>02</strong><span>Free resources</span></div>
+      <div><strong>03</strong><span>Learn at your pace</span></div>
+    </section>
+
+    <section class="section" id="resources">
+      <div class="section-heading">
+        <div><span class="eyebrow">LEARNING LIBRARY</span><h2>Explore resources</h2><p>Find a topic and start learning today.</p></div>
+        <span class="resource-count" id="resourceCount">Loading resources...</span>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search subjects or resources..." aria-label="Search resources"></label>
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All categories</option>
+          <option>Web Development</option><option>Programming</option><option>Mathematics</option><option>Science</option><option>Languages</option>
+        </select>
+      </div>
+      <div class="resource-grid" id="resourceGrid">
+        <p class="empty-state">Loading learning resources...</p>
+      </div>
+    </section>
+
+    <section class="dashboard-banner" id="dashboard">
+      <div><span class="eyebrow">YOUR LEARNING SPACE</span><h2 id="dashboardTitle">Small steps lead to big progress.</h2><p id="dashboardText">Create an account to access your student welcome area.</p></div>
+      <button class="button button-primary" id="dashboardAction">Join StudyHub</button>
+    </section>
+
+    <section class="section about-section" id="about">
+      <span class="eyebrow">OUR PURPOSE</span><h2>Education opens doors.</h2>
+      <p>StudyHub supports United Nations Sustainable Development Goal 4: Quality Education. Our goal is to make useful learning resources easier to discover and access.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">S</span> StudyHub</a><span>Learning for everyone · SDG 4</span></footer>
+
+  <div class="modal hidden" id="authModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close dialog">×</button>
+      <span class="eyebrow">WELCOME TO STUDYHUB</span>
+      <h2 id="modalTitle">Create your account</h2>
+      <p id="modalDescription">Join the learning community.</p>
+      <form id="authForm">
+        <label id="nameField">Full name<input id="nameInput" type="text" placeholder="Your name" autocomplete="name"></label>
+        <label>Email address<input id="emailInput" type="email" placeholder="you@example.com" required autocomplete="email"></label>
+        <label>Password<input id="passwordInput" type="password" placeholder="At least 6 characters" required minlength="6" autocomplete="current-password"></label>
+        <button class="button button-primary button-full" id="authSubmit" type="submit">Create account</button>
+      </form>
+      <p class="switch-auth" id="switchAuth">Already have an account? <button type="button" id="switchAuthButton">Login</button></p>
+      <p class="form-message" id="formMessage" role="status"></p>
+    </div>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
