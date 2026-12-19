@@ -4,159 +4,224 @@
 
 StudyHub is an online learning resource platform developed as part of my Full Stack Development project during my learning journey with Lenovo.
 
-The main aim of this project is to make educational resources easier for students to access through a simple, organized, and user-friendly website.
+The main purpose of StudyHub is to provide students with a simple and organized platform where they can explore useful learning resources and improve their knowledge. It aims to make learning resources easier to access and help students continue their learning journey.
 
 ## Why I Created StudyHub
 
-I created StudyHub because students often face difficulties finding useful and organized learning materials in one place. Educational resources are available across different websites and platforms, which can make learning confusing and time-consuming.
+I created StudyHub because many students face difficulties finding useful and organized learning materials online. Learning resources are available on different websites and platforms, which can make it difficult for students to find the right material.
 
-I wanted to develop a platform where students can easily explore learning resources and access educational content in an organized way.
-
-Through this project, I also wanted to apply my technical knowledge, improve my programming skills, and gain practical experience in full stack web development.
+Through StudyHub, I wanted to create a platform where students can easily explore learning resources in one place. This project also gave me an opportunity to apply my technical knowledge and improve my skills in full stack web development.
 
 ## Problem Statement
 
-Students often struggle to find organized and easily accessible educational resources. Learning materials are scattered across different platforms, making it difficult to find suitable content.
+Students often struggle to find organized and accessible learning resources. Learning materials are scattered across different websites, making it time-consuming for students to search for useful content.
 
-StudyHub aims to provide a common platform where students can conveniently explore learning resources.
+There is a need for a simple online platform that helps students discover and access learning resources easily.
 
 ## Proposed Solution
 
-StudyHub provides a user-friendly online platform where students can explore educational resources. It includes user registration, login, a home page, an about section, and a learning resources section.
+StudyHub provides an online platform where students can explore learning resources through a simple and user-friendly interface.
+
+The platform includes user registration, login, a dashboard, and a learning resources section. It aims to make the learning experience more organized and accessible.
 
 ## Objectives
 
-- To make educational resources easier to access.
-- To create a simple and user-friendly learning platform.
+- To develop a user-friendly online learning platform.
+- To provide students with easy access to learning resources.
 - To implement user registration and login functionality.
-- To apply frontend and backend development concepts.
-- To gain practical experience in full stack development.
+- To understand frontend and backend development.
+- To connect a web application with a database.
+- To improve practical full stack development skills.
 
 ## Features
 
-- Home page with project introduction.
-- User registration and login.
-- Learning resources section.
-- About page.
-- User authentication.
-- Logout functionality.
-- Simple and user-friendly interface.
+- **Home Page:** Introduces the StudyHub platform.
+- **Learning Resources:** Displays learning resources for students.
+- **About Page:** Provides information about the project.
+- **User Registration:** Allows new users to create an account.
+- **User Login:** Allows registered users to log in securely.
+- **Dashboard:** Provides access to the user dashboard after login.
+- **Authentication:** Uses password hashing and JWT-based authentication.
+- **Logout:** Allows users to securely log out.
 
 ## Technologies Used
 
-| Technology | Purpose                        |
-| ---------- | ------------------------------ |
-| HTML       | Website structure              |
-| CSS        | Website styling                |
-| JavaScript | Frontend interactivity         |
-| Node.js    | Backend development            |
-| Express.js | Server and API                 |
-| MongoDB    | Database                       |
-| Mongoose   | Database connection and models |
+### Frontend
+- HTML
+- CSS
+- JavaScript
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+- Mongoose
+
+### Other Tools and Libraries
+- Visual Studio Code
+- npm
+- bcryptjs
+- JSON Web Token (JWT)
+- Git and GitHub
 
 ## Project Screenshots
 
 ### Home Page
-
-
+![StudyHub Home Page](screenshots/home.png)
 
 ### Learning Resources Page
-
-
+![StudyHub Resources Page](screenshots/resources.png)
 
 ### About Page
-
-
+![StudyHub About Page](screenshots/about.png)
 
 ### Login Page
-
-
+![StudyHub Login Page](screenshots/login.png)
 
 ### Sign Up Page
+![StudyHub Sign Up Page](screenshots/signup.png)
 
+## Sustainable Development Goal (SDG)
 
+This project is aligned with **United Nations Sustainable Development Goal 4: Quality Education**.
 
-## Sustainable Development Goal
+SDG 4 focuses on ensuring inclusive and equitable quality education and promoting lifelong learning opportunities for all.
 
-### SDG 4 – Quality Education
-
-StudyHub supports United Nations Sustainable Development Goal 4 (Quality Education) by promoting easier access to educational resources and encouraging students to explore learning opportunities.
-
-The project reflects the importance of making learning resources accessible and supporting lifelong learning.
+StudyHub supports this goal by providing students with an online platform to explore learning resources and support their educational journey.
 
 ## Learning Outcomes
 
-Through developing StudyHub, I gained practical experience in:
+While developing this project, I gained practical experience in:
 
 - Creating web pages using HTML and CSS.
 - Adding interactivity using JavaScript.
 - Developing backend functionality using Node.js and Express.js.
-- Connecting a website to MongoDB.
+- Connecting a web application to MongoDB.
 - Implementing user registration and login.
-- Understanding frontend and backend integration.
-- Developing a full stack web application.
+- Understanding password hashing and authentication.
+- Organizing a full stack project.
+- Using GitHub for project management and version control.
 
 ## Future Scope
 
-- Student profile management.
-- Search and filter learning resources.
-- Video learning materials.
-- Online quizzes and assessments.
-- Admin dashboard to manage resources.
-- Downloadable study materials.
+In the future, StudyHub can be improved by adding:
+
+- More learning resources and study materials.
+- Search and filter functionality.
+- Resource categories based on subjects.
+- Video tutorials and downloadable notes.
+- User profile management.
+- Bookmarking favourite resources.
+- An admin panel to manage learning resources.
 
 ## How to Run the Project
 
-1. Install Node.js and MongoDB.
+Follow these steps to run StudyHub on your local computer.
 
-2. Clone or download this repository.
+### 1. Clone the Repository
 
-3. Open the project folder in Visual Studio Code.
+```bash
+git clone https://github.com/mangaonkarpriyada-code/StudyHub.git
+```
 
-4. Install dependencies:
+### 2. Open the Project Folder
 
-   ```bash
-   npm install
-   ```
+```bash
+cd StudyHub
+```
 
-5. Create a `.env` file in the project root and configure:
+If your project files are inside another `StudyHub` folder, open the inner folder containing `package.json` and `server.js`.
 
-   ```env
-   PORT=3000
-   MONGODB_URI=mongodb://127.0.0.1:27017/studyhub
-   JWT_SECRET=your_secret_key
-   ```
+### 3. Install Dependencies
 
-6. Start MongoDB on your computer.
+```bash
+npm install
+```
 
-7. Start the application:
+### 4. Configure Environment Variables
 
-   ```bash
-   npm start
-   ```
+Create a `.env` file in the project root directory and add the required configuration:
 
-8. Open your browser and visit:
+```env
+PORT=3000
+MONGODB_URI=mongodb://127.0.0.1:27017/studyhub
+JWT_SECRET=your_secret_key
+```
 
-   [http://localhost:3000](http://localhost:3000)
+Use your own secret key. Do not upload your actual `.env` file to GitHub.
 
-## Project Details
+### 5. Start the Server
 
-**Project Name:** StudyHub – Online Learning Resource Platform
+```bash
+npm start
+```
 
-**Project Domain:** Full Stack Web Development
+### 6. Open the Application
 
-**Learning Journey:** Lenovo
+Open your browser and visit:
 
-**SDG:** Goal 4 – Quality Education
+http://localhost:3000
+
+Make sure MongoDB is running before starting the application.
+
+## Project Structure
+
+```text
+StudyHub/
+│
+├── public/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── app.js
+│   └── index.html
+│
+├── src/
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── models/
+│   │   └── User.js
+│   └── routes/
+│       ├── authRoutes.js
+│       └── resourceRoutes.js
+│
+├── data/
+│   └── README.txt
+│
+├── screenshots/
+│   ├── home.png
+│   ├── resources.png
+│   ├── about.png
+│   ├── login.png
+│   └── signup.png
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── README.md
+└── server.js
+```
 
 ## Acknowledgement
 
-I would like to thank Lenovo for providing me with a learning opportunity that helped me improve my technical knowledge and practical development skills.
+I would like to express my sincere gratitude to Lenovo for providing me with the opportunity to learn and develop my technical skills through this learning journey.
 
-Developing StudyHub was a valuable experience that allowed me to apply what I learned and build a full stack web application.
+I am also thankful to everyone who supported and guided me during the development of this project.
 
 ## Conclusion
 
-StudyHub is an effort to make educational resources easier to explore and access. This project helped me strengthen my full stack development skills and understand how technology can support quality education.
+StudyHub is a step towards making online learning resources easier to explore and access. Developing this project helped me understand how frontend, backend, and database technologies work together to create a full stack web application.
 
-**Thank you for visiting my project!**
+This project has improved my practical development skills and motivated me to continue learning and building more useful applications.
+
+---
+
+**Project Name:** StudyHub – Online Learning Resource Platform
+
+**Project Type:** Full Stack Development Project
+
+**Developer:** Priyada Kishor Mangaonkar
+
+**GitHub Repository:** https://github.com/mangaonkarpriyada-code/StudyHub
